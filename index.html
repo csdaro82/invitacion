@@ -1,1 +1,184 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#06152a"><title>Cena Navideña SIO 2026</title><meta name="description" content="Viernes 11 de diciembre, 20h00. Cena navideña del equipo SIO."><style>*{box-sizing:border-box}body{margin:0;background:#06152a;display:flex;justify-content:center;align-items:center;min-height:100svh}main{position:relative;width:min(100%, 680px);line-height:0;overflow:hidden}img{width:100%;height:auto;display:block}canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}a{position:absolute;left:30%;top:70.5%;width:45%;height:8.5%;border-radius:40px;z-index:2;outline-offset:4px;animation:glow 2s infinite alternate}a:focus-visible{outline:3px solid white}@keyframes glow{to{box-shadow:0 0 24px 4px #ffce6470}}@media(prefers-reduced-motion:reduce){a{animation:none}}</style></head><body><main><img src="navidad_sio.jpg" alt="Banco Central del Ecuador. Equipo SIO. Cena Navideña 2026. Viernes 11 de diciembre, 20h00. ¡Los esperamos!"><canvas aria-hidden="true"></canvas><a href="https://www.google.com/maps/search/?api=1&amp;query=-0.26482048630714417%2C-78.48482513427734" target="_blank" rel="noopener noreferrer" aria-label="¿Cómo llegar? Abrir ubicación en Google Maps"></a></main><script>const c=document.querySelector('canvas'),ctx=c.getContext('2d'),m=document.querySelector('main');let w,h;const flakes=Array.from({length:85},()=>({x:Math.random(),y:Math.random(),r:Math.random()*2+0.5,v:Math.random()*.0002+.00008,p:Math.random()*6.28}));function resize(){w=c.width=m.clientWidth;h=c.height=m.clientHeight}new ResizeObserver(resize).observe(m);resize();let last=0;function frame(t){let dt=Math.min(t-last,40);last=t;ctx.clearRect(0,0,w,h);for(const f of flakes){f.y=(f.y+f.v*dt)%1;let x=(f.x*w+Math.sin(t*.001+f.p)*12+w)%w,y=f.y*h;ctx.beginPath();ctx.fillStyle='rgba(255,255,255,.72)';ctx.arc(x,y,f.r,0,Math.PI*2);ctx.fill()}requestAnimationFrame(frame)}if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(frame);</script></body></html>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#06152a">
+
+    <title>Cena Navideña SIO 2026</title>
+
+    <meta name="description"
+          content="Viernes 11 de diciembre, 20h00. Cena navideña del equipo SIO.">
+
+    <!-- Vista previa para WhatsApp -->
+    <meta property="og:title"
+          content="🎄 Cena Navideña SIO 2026">
+
+    <meta property="og:description"
+          content="Viernes 11 de diciembre | 20h00. ¡Los esperamos!">
+
+    <meta property="og:image"
+          content="https://csdaro82.github.io/invitacion/navidad_sio.jpg">
+
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1536">
+    <meta property="og:image:type" content="image/jpeg">
+
+    <meta property="og:url"
+          content="https://csdaro82.github.io/invitacion/">
+
+    <meta property="og:type" content="website">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #06152a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100svh;
+        }
+
+        main {
+            position: relative;
+            width: min(100%, 680px);
+            line-height: 0;
+            overflow: hidden;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        a {
+            position: absolute;
+            left: 30%;
+            top: 70.5%;
+            width: 45%;
+            height: 8.5%;
+            border-radius: 40px;
+            z-index: 2;
+            outline-offset: 4px;
+            animation: glow 2s infinite alternate;
+        }
+
+        a:focus-visible {
+            outline: 3px solid white;
+        }
+
+        @keyframes glow {
+            to {
+                box-shadow: 0 0 24px 4px #ffce6470;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            a {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+
+        <!-- Imagen de la invitación -->
+        <img src="navidad_sio.jpg"
+             alt="Banco Central del Ecuador.
+                  Equipo SIO.
+                  Cena Navideña 2026.
+                  Viernes 11 de diciembre, 20h00.
+                  ¡Los esperamos!">
+
+        <!-- Capa de nieve animada -->
+        <canvas aria-hidden="true"></canvas>
+
+        <!-- Botón interactivo de Google Maps -->
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=-0.26482048630714417%2C-78.48482513427734"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="¿Cómo llegar? Abrir ubicación en Google Maps">
+        </a>
+
+    </main>
+
+    <script>
+        const c = document.querySelector('canvas');
+        const ctx = c.getContext('2d');
+        const m = document.querySelector('main');
+
+        let w, h;
+
+        // Generación de copos de nieve
+        const flakes = Array.from({ length: 85 }, () => ({
+            x: Math.random(),
+            y: Math.random(),
+            r: Math.random() * 2 + 0.5,
+            v: Math.random() * 0.0002 + 0.00008,
+            p: Math.random() * 6.28
+        }));
+
+        // Adaptación al tamaño de la pantalla
+        function resize() {
+            w = c.width = m.clientWidth;
+            h = c.height = m.clientHeight;
+        }
+
+        new ResizeObserver(resize).observe(m);
+        resize();
+
+        let last = 0;
+
+        // Animación de nieve
+        function frame(t) {
+
+            let dt = Math.min(t - last, 40);
+            last = t;
+
+            ctx.clearRect(0, 0, w, h);
+
+            for (const f of flakes) {
+
+                f.y = (f.y + f.v * dt) % 1;
+
+                let x = (
+                    f.x * w +
+                    Math.sin(t * 0.001 + f.p) * 12 +
+                    w
+                ) % w;
+
+                let y = f.y * h;
+
+                ctx.beginPath();
+                ctx.fillStyle = 'rgba(255,255,255,.72)';
+                ctx.arc(x, y, f.r, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            requestAnimationFrame(frame);
+        }
+
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            requestAnimationFrame(frame);
+        }
+    </script>
+
+</body>
+</html>
